@@ -1,4 +1,35 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#000000"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ريلز التاريخ"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"></head><body>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#000000"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ريلز التاريخ"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><style id="glass-theme">
+/* شكل زجاجي زي مشغّل المنصة. امسح البلوك ده لو عايز ترجع للشكل القديم */
+html:root{--accent:#0a84ff;--red:#0a84ff;--g-bg:rgba(38,38,42,.58);--g-brd:rgba(255,255,255,.16);--g-hl:inset 0 1px 0 rgba(255,255,255,.28),inset 0 -1px 0 rgba(255,255,255,.04)}
+body,button{font-family:"IBM Plex Sans Arabic","SF Arabic",-apple-system,"Segoe UI",Cairo,Tahoma,sans-serif}
+.ra svg,.top .ib svg{width:24px;height:24px}
+.ra{gap:3px}
+.ra svg{box-sizing:content-box;padding:11px;border-radius:50%;background:var(--g-bg);border:1px solid var(--g-brd);box-shadow:var(--g-hl);filter:none}
+.ra .sp{width:46px;height:46px;border-radius:50%;background:var(--g-bg);border:1px solid var(--g-brd);box-shadow:var(--g-hl)}
+.ra.on.like svg{fill:#ff453a}
+.rail{gap:8px}
+.top .ib{background:var(--g-bg);border:1px solid var(--g-brd);box-shadow:var(--g-hl);border-radius:50%}
+.top{padding:calc(env(safe-area-inset-top,0px) + 8px) 10px 0}
+.top svg{filter:none}
+.nav{background:transparent;border:0;padding:0 12px calc(env(safe-area-inset-bottom,0px) + 8px)}
+.nav>div{background:var(--g-bg);border:1px solid var(--g-brd);box-shadow:var(--g-hl);border-radius:999px;max-width:460px}
+.nav .mid i{border-radius:999px;background:var(--accent);box-shadow:var(--g-hl)}
+.nav .mid svg{fill:#fff}
+.acts .red,.pli .red,.btn:not(.alt),.tile .tg,.tile .pg b{background:var(--accent)}
+.acts button,.btn,.pli .red{border-radius:999px;box-shadow:var(--g-hl)}
+.acts .grey,.btn.alt{background:var(--g-bg);border:1px solid var(--g-brd)}
+.pl{border-radius:22px;border:1px solid var(--g-brd)}
+.tile{border-radius:14px}
+.sheet{background:rgba(30,30,32,.9);border:1px solid var(--g-brd);border-radius:28px 28px 0 0;box-shadow:var(--g-hl)}
+.hint{background:var(--g-bg);border:1px solid var(--g-brd);box-shadow:var(--g-hl);border-radius:20px}
+.end{background:rgba(0,0,0,.86)}
+/* التمويه الحقيقي للأجهزة القوية بس */
+html:not(.lite) :is(.nav>div,.sheet,.hint,.top .ib){-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%)}
+@media (prefers-reduced-transparency:reduce){:root{--g-bg:rgba(38,38,42,.95)}html :is(.nav>div,.sheet,.hint,.top .ib){-webkit-backdrop-filter:none!important;backdrop-filter:none!important}}
+html.lite .art svg,html.lite .art svg *,html.lite .cap{filter:none!important}
+</style>
+<script>if((navigator.deviceMemory&&navigator.deviceMemory<=4)||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=4)||(navigator.connection&&navigator.connection.saveData))document.documentElement.classList.add('lite')</script>
+</head><body>
 <title>ريلز التاريخ</title>
 <meta name="claude:search" content="مشغّل ريلز تعليمية بالعامية المصرية لمذكرة التاريخ، الوحدتين الأولى والتانية بدروسهم: أجزاء قصيرة متحركة برسوم فلات ليلية وتعليق مكتوب وصوت يقرا، تتفرج عليها زي التيك توك وتذاكر. فيها قصة نشأة الدولة المصرية، أركان الدولة، الهكسوس، الفرس، الإسكندر، الرومان، والتحولات في العصور الوسطى.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;900&family=Reem+Kufi:wght@500;700&display=swap">
