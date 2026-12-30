@@ -4830,7 +4830,7 @@
         }
 
         body.light-mode .auth-background-gallery img {
-            opacity: 1;
+            opacity: 0.7;
             box-shadow: 0 14px 30px rgba(28, 48, 78, 0.12);
         }
 
@@ -12155,47 +12155,6 @@ html body .courses-grid:not(#playlistItemsContainer):not(#teacherItemsContainer)
 html body .courses-grid:not(#playlistItemsContainer):not(#teacherItemsContainer) .sk-line{height:13px!important;margin:14px 8px 0}
 html body .courses-grid:not(#playlistItemsContainer):not(#teacherItemsContainer) .sk-line+.sk-line{margin-top:9px}
 html body .courses-grid:not(#playlistItemsContainer):not(#teacherItemsContainer) .sk-btn{height:42px!important;margin:16px 0 2px!important}
-</style>
-<style id="light-definition">
-html body.light-mode .auth-page{--field-line:rgba(35,50,95,.34);--ink-3:rgba(30,35,55,.62)}
-html body.light-mode .auth-page .main-card{border:1.5px solid rgba(35,50,95,.24)!important}
-html body.light-mode .auth-page .role-selector{box-shadow:inset 0 0 0 1px rgba(35,50,95,.34)!important}
-html body.light-mode .auth-page .role-btn.active{box-shadow:0 0 0 1px rgba(35,50,95,.28),0 3px 10px rgba(35,50,95,.18)!important}
-html body.light-mode .auth-theme-toggle{box-shadow:0 0 0 1px rgba(35,50,95,.3)!important}
-</style>
-<style id="light-calm">
-/* الوضع النهاري الهادي: خلفية رمادي مزرق بدل الأبيض، وحدود وكتابة أوضح.
-   لتغيير درجة الإضاءة عدّل --lc-bg (الخلفية) و --lc-card (الكروت). */
-html body.light-mode{
- --lc-bg:#d8dce5;--lc-card:#eceef3;--lc-field:#e0e3eb;--lc-line:rgba(28,40,75,.24);
- --bg:var(--lc-bg);--bg-dark:var(--lc-bg);--surface:var(--lc-field);--surface-2:#d3d7e1;
- --panel:var(--lc-card);--bg-card:var(--lc-card);--bg-card2:var(--lc-field);--bg-hover:#d3d7e1;
- --hair:var(--lc-line);--border:var(--lc-line);--border-hover:rgba(28,40,75,.42);
- --t1:#0c0d12;--t2:rgba(12,13,18,.82);--t3:rgba(12,13,18,.66);
- --text-primary:#0c0d12;--text-secondary:#343945;--text-muted:#4c515e;
- --hl:inset 0 1px 0 rgba(255,255,255,.4);--drop:0 10px 28px rgba(25,35,70,.18);
- --tm-card:var(--lc-card);--tm-card-h:#f1f2f6;--tm-hair:var(--lc-line);
- --pl-card:var(--lc-card);--pl-card-h:#f1f2f6;--pl-hair:var(--lc-line);
- background:var(--lc-bg)!important}
-html:has(body.light-mode){background:#d8dce5!important}
-/* الكروت */
-html body.light-mode :is(#lc0#lc1,.course-card,.teacher-card,.more-card){
- --ck-bg:var(--lc-card);background:var(--lc-card)!important;
- box-shadow:0 0 0 1px var(--lc-line),0 12px 26px -16px rgba(25,35,70,.45)!important}
-/* التبويبات والعناوين */
-html body.light-mode .tabs{background:#cdd1dc!important;border-color:var(--lc-line)!important}
-html body.light-mode .tab-btn.active{background:#f1f2f6!important;box-shadow:0 0 0 1px var(--lc-line),0 3px 10px rgba(25,35,70,.18)!important}
-html body.light-mode .tab-content>h3{background:var(--lc-card)!important;box-shadow:0 0 0 1px var(--lc-line),0 8px 18px -12px rgba(25,35,70,.4)!important}
-/* القوائم والنوافذ */
-html body.light-mode :is(.profile-dropdown,.payment-content,.confirm-content,.search-bar,.search-results,.as-panel,.pay-hud-card,#otpModal .lg-card){
- background:var(--lc-card)!important;box-shadow:0 0 0 1px var(--lc-line),0 18px 40px -18px rgba(25,35,70,.45)!important}
-html body.light-mode :is(.profile-btn,.pl-back){background:var(--lc-card)!important;box-shadow:0 0 0 1px var(--lc-line)!important}
-/* صفحة الدخول */
-html body.light-mode .auth-page::before{background:radial-gradient(circle min(36vmax,540px) at calc(50% + min(14vmax,200px)) calc(50% - min(18vmax,260px)),rgba(10,132,255,.3),transparent 70%),radial-gradient(circle min(34vmax,520px) at calc(50% - min(16vmax,230px)) calc(50% + min(20vmax,280px)),rgba(90,200,250,.32),transparent 70%),#d8dce5!important}
-html body.light-mode .auth-page{background:var(--lc-bg)!important}
-html body.light-mode .auth-page .main-card{background:var(--lc-card)!important}
-html body.light-mode .auth-page .auth-theme-toggle{background:var(--lc-card)!important}
-html body.light-mode .auth-page .input-group :is(input,select){background-color:var(--lc-field)!important}
 </style>
 </body>
 
