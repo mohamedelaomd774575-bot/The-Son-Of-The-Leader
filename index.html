@@ -12096,7 +12096,7 @@ body.light-mode .as-act{color:#1e9e45}
         </a>
         <a class="as-row" id="asDesktop" href="#" role="button">
             <span class="as-ic desktop"><i class="fa-brands fa-windows"></i></span>
-            <span class="as-txt"><b>الكمبيوتر (Windows)</b><small>تثبيت من المتصفح</small></span>
+            <span class="as-txt"><b>الكمبيوتر (Windows)</b><small>تحميل اختصار للمنصة</small></span>
             <i class="fas fa-download as-act"></i>
         </a>
         <div class="as-row off" aria-disabled="true">
@@ -12140,7 +12140,18 @@ body.light-mode .as-act{color:#1e9e45}
         if (opener && opener.focus) opener.focus();
     };
     android.addEventListener('click', function () { setTimeout(closeAppSheet, 400); });
-    desktop.addEventListener('click', function (e) { e.preventDefault(); closeAppSheet(); installApp(); });
+    desktop.addEventListener('click', function (e) {
+        e.preventDefault();
+        var file = new Blob(['[InternetShortcut]\r\nURL=https://the-son-of-the-leader-edu.vercel.app/\r\n'], { type: 'application/octet-stream' });
+        var link = document.createElement('a');
+        link.href = URL.createObjectURL(file);
+        link.download = 'الخلاصة.url';
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        setTimeout(function () { URL.revokeObjectURL(link.href); }, 10000);
+        closeAppSheet();
+    });
 })();
 </script>
 <style id="cardsSparseGrid">
