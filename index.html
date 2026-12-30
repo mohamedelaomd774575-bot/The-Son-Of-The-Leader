@@ -7286,19 +7286,9 @@ try{var V='keys-2026-09';if(localStorage.getItem('sb_key_ver')!==V){Object.keys(
                             payload.mother_phone = PhoneAuth.digits(document.getElementById('regMotherPhone').value);
                         }
                         authLoader.classList.add('active');
-                        const flow = PhoneAuth.flows.reg;
-                        if (!flow.ref) {
-                            authLoaderText.textContent = 'جاري تجهيز كود التحقق...';
-                            const r = await PhoneAuth.begin('reg', phone, 'signup');
-                            if (!r.ok) throw new Error(r.error);
-                                                        return;
-                        }
-                        const code = PhoneAuth.digits(document.getElementById('regCode').value);
-                        if (code.length !== 6) { PhoneAuth.show('reg'); return; }
-                        authLoaderText.textContent = 'جاري التحقق وإنشاء حسابك...';
-                        const res = await PhoneAuth.call({ action: 'register', ...payload, ref: flow.ref, code });
+                        authLoaderText.textContent = 'جاري إنشاء حسابك...';
+                        const res = await PhoneAuth.call({ action: 'register', ...payload });
                         if (!res.ok) throw new Error(res.error);
-                        PhoneAuth.reset('reg');
                         if (res.pending_teacher) {
                             StudentApp.ui.showAlert('✅ تم تسجيل طلبك كمدرس بنجاح! سيتم مراجعة طلبك من قبل إدارة المنصة وإبلاغك بالنتيجة.', 'success');
                             return;
